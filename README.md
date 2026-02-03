@@ -1,0 +1,1 @@
+This AI coursework focuses on applying intelligent systems to healthcare to improve diagnosis, treatment, and patient outcomes. It explores data-driven methods, ethical considerations, and secure data handling, aiming to support healthcare professionals and enhance care delivery for individuals and communities in need.
